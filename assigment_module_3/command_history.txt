@@ -1,0 +1,10 @@
+
+#1 $ ls
+Cargo.lock
+Cargo.toml
+command_history.txt
+src
+target
+
+#2 $ ll
+ERROR: No such file or directory (os error 2)
